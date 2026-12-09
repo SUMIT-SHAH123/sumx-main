@@ -1,0 +1,20 @@
+{
+  "last_synced": "2026-12-09 15:18:21 UTC",
+  "total_applications": 1,
+  "total_users": 0,
+  "total_license_keys": 0,
+  "total_managed_accounts": 1,
+  "storage_files": [
+    "storage/accounts.json",
+    "storage/apps.json",
+    "storage/licenses.json",
+    "storage/licenses.txt",
+    "storage/users.json",
+    "storage/users.txt",
+    "storage/all_apps_records.txt",
+    "storage/owner_credentials.txt",
+    "storage/owner_credentials.json",
+    "storage/system_stats.json",
+    "storage/applications/<app_name>/"
+  ]
+}

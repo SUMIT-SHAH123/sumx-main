@@ -1,0 +1,14 @@
+{
+  "id": 1,
+  "app_id": "32CUFGiBFU",
+  "name": "PANEL",
+  "secret": "7a3a348aa6240f9ecdc4a929c40f8c74cedec517e792776ad5f83e1a38c40a1a",
+  "version": "1.0",
+  "status": "ONLINE",
+  "download_url": "http://127.0.0.1:5000/releases",
+  "hwid_lock": true,
+  "webhook_url": "",
+  "description": "",
+  "created_at": 1796829501,
+  "formatted_created": "2026-12-09 15:18:21 UTC"
+}

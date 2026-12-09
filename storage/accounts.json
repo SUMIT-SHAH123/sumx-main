@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "username": "sumitshah27300@gmail.com",
+    "password": "[PROTECTED_HASH]",
+    "role": "owner",
+    "plan": "owner",
+    "app_id": "",
+    "app_name": "All Applications",
+    "email": "sumitshah27300@gmail.com",
+    "allowed_levels": "",
+    "status": "ACTIVE",
+    "balance": 1000.0,
+    "created_at": 1796829501,
+    "formatted_date": "2026-12-09 15:18:21 UTC"
+  }
+]

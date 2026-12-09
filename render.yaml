@@ -1,0 +1,36 @@
+services:
+  - type: web
+    name: sumx
+    env: python
+    plan: free
+    branch: main
+    rootDirectory: .
+    autoDeploy: true
+    buildCommand: pip install --upgrade pip && pip install -r requirements.txt
+    startCommand: gunicorn --bind 0.0.0.0:$PORT --workers 2 --timeout 120 --access-logfile - --error-logfile - app:app
+    envVars:
+      - key: PORT
+        value: 10000
+      - key: PYTHON_VERSION
+        value: 3.11.0
+      - key: PYTHONDONTWRITEBYTECODE
+        value: "1"
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      # ⚠️ CRITICAL: FREE TIER USES EPHEMERAL FILESYSTEM - ALL DATA IS LOST ON RESTART! ⚠️
+      # 
+      # Without DATABASE_URL, your applications will be AUTOMATICALLY DELETED after:
+      #   - Server restarts (free tier sleeps after 15 min inactivity)
+      #   - Code redeployments
+      #   - Any service restart
+      # 
+      # 🔧 FIX: Add persistent PostgreSQL database:
+      # 1. Create PostgreSQL database on Render (New + → PostgreSQL → Free tier)
+      # 2. Copy "External Database URL"
+      # 3. Uncomment and set DATABASE_URL below:
+      #
+      # - key: DATABASE_URL
+      #   value: postgresql://user:pass@host/dbname
+      #
+      # See EPHEMERAL_FILESYSTEM_FIX.md for complete step-by-step instructions!
+      # Alternative: Use Neon.tech (5GB free): https://neon.tech
